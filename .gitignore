@@ -1,0 +1,13 @@
+# Sistema / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vercel / Deploy
+.vercel
+.env
+.env.*
+
+# Rascunhos locais
+dados.txt
+*.log
