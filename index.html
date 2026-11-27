@@ -3281,8 +3281,16 @@
         }
 
         function updatePagination() {
+          var controls = document.querySelector('.gallery-nav-controls');
+          var hasOverflow = track.scrollWidth > track.clientWidth + 6;
+          if (controls) controls.style.display = hasOverflow ? 'flex' : 'none';
           if (!pagination) return;
           pagination.innerHTML = '';
+          if (!hasOverflow) {
+            pagination.style.display = 'none';
+            return;
+          }
+          pagination.style.display = 'flex';
           var step = getScrollStep();
           var pages = Math.max(1, Math.round(track.scrollWidth / step));
           if (pages <= 1) return;
