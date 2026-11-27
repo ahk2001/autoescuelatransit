@@ -310,8 +310,8 @@
       align-items: center;
       flex-shrink: 0;
       background: rgba(255, 255, 255, 0.96);
-      padding: 6px 14px;
-      border-radius: 14px;
+      padding: 8px 18px;
+      border-radius: 16px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
       transition: transform 0.25s ease, padding 0.35s ease;
     }
@@ -319,44 +319,20 @@
     .editorial-brand-link:hover { transform: translateY(-1px) scale(1.02); }
 
     .editorial-brand-logo {
-      height: 52px;
+      height: 84px;
       width: auto;
-      max-width: 210px;
+      max-width: 340px;
       object-fit: contain;
       display: block;
       transition: height 0.35s ease;
     }
 
-    .editorial-nav.scrolled .editorial-brand-logo { height: 40px; }
+    .editorial-nav.scrolled .editorial-brand-logo { height: 56px; }
 
     .nav-actions-group {
       display: flex;
       align-items: center;
       gap: 10px;
-    }
-
-    .nav-cta-pill {
-      display: none;
-    }
-
-    @media (min-width: 768px) {
-      .nav-cta-pill {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: var(--tr-yellow);
-        color: #070A0F;
-        padding: 9px 18px;
-        border-radius: 9999px;
-        font-weight: 800;
-        font-size: 0.86rem;
-        box-shadow: 0 6px 20px rgba(245, 184, 0, 0.25);
-        transition: all 0.25s ease;
-      }
-      .nav-cta-pill:hover {
-        background: var(--tr-yellow-hover);
-        transform: translateY(-1px);
-      }
     }
 
     .editorial-menu-btn {
@@ -404,9 +380,9 @@
     }
 
     @media (max-width: 768px) {
-      .editorial-brand-link { padding: 4px 10px; border-radius: 10px; }
-      .editorial-brand-logo { height: 40px; max-width: 165px; }
-      .editorial-nav.scrolled .editorial-brand-logo { height: 34px; }
+      .editorial-brand-link { padding: 5px 12px; border-radius: 12px; }
+      .editorial-brand-logo { height: 58px; max-width: 240px; }
+      .editorial-nav.scrolled .editorial-brand-logo { height: 42px; }
       .editorial-menu-btn { padding: 7px 14px; font-size: 0.84rem; gap: 8px; }
     }
 
@@ -2238,10 +2214,6 @@
       </a>
 
       <div class="nav-actions-group">
-        <button type="button" class="nav-cta-pill js-open-triage" data-curso="Permiso B (Coche)">
-          <span>Consulta rápida</span>
-          <span aria-hidden="true">→</span>
-        </button>
         <button type="button" class="editorial-menu-btn" id="openMenuBtn" aria-label="Abrir menú de navegación">
           <span>Menú</span>
           <span class="editorial-burger-icon" aria-hidden="true">
@@ -2297,23 +2269,9 @@
 
       <div class="hero-editorial-inner">
         <div class="hero-lead-editorial">
-          <div class="hero-badges-row">
-            <span class="hero-pill-badge">Centro Homologado DGT</span>
-            <span class="hero-pill-badge">Teórica Intensiva 4 Días</span>
-            <span class="hero-pill-badge">Desde 1985 en Castellón</span>
-          </div>
-          <h1 class="hero-editorial-title">
+          <h1 class="hero-editorial-title" style="margin-bottom: 0;">
             Tu carnet de conducir en Castellón, <em>al volante contigo.</em>
           </h1>
-          <div class="hero-cta-row">
-            <button type="button" class="btn-editorial btn-brand js-open-triage" data-curso="Permiso B (Coche)">
-              <span>Consultar disponibilidad y tarifas</span>
-              <span aria-hidden="true">→</span>
-            </button>
-            <a href="tel:+34964342437" class="btn-editorial btn-outline-light">
-              <span>Llamar: 964 34 24 37</span>
-            </a>
-          </div>
         </div>
       </div>
     </section>
